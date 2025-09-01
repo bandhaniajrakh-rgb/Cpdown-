@@ -1,9 +1,10 @@
-api_id = 22779671
-api_hash = "125d8d88b77309dc3b154cbbfc2dacb2"
-bot_token = "6948815452:AAHLdIf8gKLDp_MMkt8iSJ6wLOTdsAsIq-I"
-auth_users = [1713924419]
-sudo_user = 1713924419
-log_channel = -1002143629860
-txt_channel = -1002049391187
+api_id = 21546266
+api_hash = "566bbdbeac565e01e74dc835ddb926ac"
+bot_token = "8465253410:AAFeqZOgrXNfQpwDcZeUhjjIgYm8dYVYegI"
+auth_users = [798617198]
+sudo_user = 798617198
+log_channel = -1002938056549
+txt_channel = -1002938056549
+
 
 
